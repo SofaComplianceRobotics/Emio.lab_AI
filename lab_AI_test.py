@@ -43,9 +43,9 @@ class MLPController(Sofa.Core.Controller):
         self.emio.addData(name="target_Y", type="float", value=-10.0)
         self.emio.addData(name="target_Z", type="float", value=0.0)
         group = "MLP Controller"
-        MyGui.MyRobotWindow.addSettingInGroup("TCP X", self.emio.target_X, -150.0, 150.0, group)
-        MyGui.MyRobotWindow.addSettingInGroup("TCP Y", self.emio.target_Y, -200.0, -50.0, group)
-        MyGui.MyRobotWindow.addSettingInGroup("TCP Z", self.emio.target_Z, -150.0, 150.0, group)
+        MyGui.MyRobotWindow.Settings.addData("TCP X", self.emio.target_X, -150.0, 150.0, group)
+        MyGui.MyRobotWindow.Settings.addData("TCP Y", self.emio.target_Y, -200.0, -50.0, group)
+        MyGui.MyRobotWindow.Settings.addData("TCP Z", self.emio.target_Z, -150.0, 150.0, group)
 
         
     def onAnimateBeginEvent(self, _):
